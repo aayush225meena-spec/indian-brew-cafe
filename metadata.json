@@ -1,0 +1,6 @@
+{
+  "name": "The Indian Brew Cafe",
+  "description": "A premium modern sensory experience of signature Indian coffees, fresh artisanal cakes, and exquisite warm cafe moments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

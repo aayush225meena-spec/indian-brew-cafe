@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Premium Coffee Palette */
+  --color-cafe-dark: #0f0a06;      /* Deepest dark roasted bean */
+  --color-cafe-bean: #1a100a;      /* Rich dark brown */
+  --color-cafe-roast: #2c1a10;     /* Medium-dark roast brown */
+  --color-cafe-crema: #ede4dc;     /* Light luxurious cream beige */
+  --color-cafe-beige: #a68c6d;     /* Warm elegant beige */
+  --color-cafe-warmbeige: #d0c2b2; /* Light warm accent beige */
+  --color-cafe-gold: #d4af37;      /* Classic luxury gold */
+  --color-cafe-brightgold: #f3e5ab;/* Bright glowing cream gold */
+}
+
+/* Custom scrollbar and smooth scroll behaviors */
+html {
+  scroll-behavior: smooth;
+  background-color: #0f0a06;
+  color: #ede4dc;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0a06;
+}
+::-webkit-scrollbar-thumb {
+  background: #2c1a10;
+  border-radius: 4px;
+  border: 1px solid #d4af37;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Custom utilities */
+.glass-panel {
+  background: rgba(26, 16, 10, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.glass-panel-light {
+  background: rgba(237, 228, 220, 0.05);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(237, 228, 220, 0.1);
+}
+
+/* Float Animation keyframes */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float-slow {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-fast {
+  animation: float 4s ease-in-out infinite;
+}
+
